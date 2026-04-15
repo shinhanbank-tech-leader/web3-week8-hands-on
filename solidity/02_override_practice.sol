@@ -22,13 +22,13 @@ contract Animal {
 contract Dog is Animal {
     // TODO: 부모 함수를 재정의하는 키워드를 채워보세요
     function speak() public pure ________ returns (string memory) {
-        return "Woof!";
+        return ________;
     }
 }
 
 contract Cat is Animal {
     // TODO: Cat도 동일하게 채워보세요
     function speak() public pure ________ returns (string memory) {
-        return "Meow!";
+        return ________;
     }
 }

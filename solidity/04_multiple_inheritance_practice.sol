@@ -19,7 +19,7 @@ contract A {
         return "Hello from A";
     }
 
-    function greet() public pure virtual returns (string memory) {
+    function greet() public pure ________ returns (string memory) {
         return "Hi from A";
     }
 }
@@ -33,18 +33,14 @@ contract B {
 
 // TODO: A와 B를 모두 상속받도록 채워보세요
 contract C is ________, ________ {
-
-    // TODO: 두 부모 모두에 hello()가 있을 때 override 옆에 뭘 써야 할까요?
-    function hello() public pure override(________, ________) returns (string memory) {
+    function hello() public pure override(A, B) returns (string memory) {
         return "Hello from C";
     }
 }
 
-// TODO: A와 B를 모두 상속받도록 채워보세요
+// TODO: 부모 컨트랙트 상속 순서를 바꿔보고 함수 결과를 확인해보세요
 contract D is ________, ________ {
-
-    // TODO: 부모 컨트랙트 순서를 바꿔보고 함수 결과를 확인해보세요
-    function hello() public pure override(________, ________) returns (string memory) {
+    function hello() public pure override(A, B) returns (string memory) {
         return super.hello();
     }
 }
